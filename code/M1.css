@@ -1,0 +1,153 @@
+body {
+  background-image: url("images/s1.jpeg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+      }
+
+.logo1 {
+  color: rgb(240, 216, 216);
+  font-weight: bold;
+  font-size: 20px;
+  margin: 0;
+  font-family: 'Courier New', Courier, monospace}
+
+  a {
+    color: white;
+    size: 100px;
+  }
+  
+  .H {
+    color: white;
+    background-color: #4CAF50;
+    border-radius: 10px;
+    cursor: pointer;
+    height: 30px;
+    width: auto;
+    margin-left: 320px;
+    transition: opacity 0s;
+    border: 0;
+    font-style: italic;
+    opacity: .8
+  }
+.H:hover {
+    opacity: 0.65;
+  }
+
+.hi { 
+  height: auto;
+  font-size: 50px; 
+  font-weight: normal; 
+  text-align: center;
+  color: rgb(206, 102, 102);
+  font-weight: normal;
+  transition: opacity 1s;
+  transition: text-shadow 1s;
+  transition: color 1s;
+  padding: 0;
+}
+.hi:hover {
+  opacity: 1;
+  color: rgb(206, 102, 102);
+  font-weight: normal;
+  text-shadow: 5px 5px 10px rbga(0 0 0 0.5);
+}
+.bottom {
+  text-align: left;
+  font-style: italic;
+  font: bold;
+}
+
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* button */
+
+.dropdown-btn {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 35px;
+  font-size: 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 100px;
+  opacity: 1;
+  position: sticky;
+  margin: 9px;
+}
+
+/* self explanatory */
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #ffffff;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px rgba(0,0,0,.2);
+  border-radius: 4px;
+  z-index: 1;
+}
+
+/* Links */
+
+.dropdown-content a {
+  color: black;
+  padding: 10px 14px;
+  text-decoration: none;
+  display: rgb(82, 73, 73);
+}
+
+/* Hover effects */
+
+.dropdown-content a:hover {
+  background-color: #f1f1f1;
+  padding-bottom: 0;
+  padding-top: 0;
+}
+
+.dropdown-btn:hover {
+  background-color: #45a049;
+  opacity: .8;
+}
+
+/* Top Nav */
+
+*{
+  margin: 0;
+  padding: 0;
+}
+nav {
+  background: #4CAF50;
+  padding: .5rem;
+  opacity: .8;
+}
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-around;
+}
+nav ul li {
+  display: inline;
+}
+nav ul li a {
+color: white;
+text-decoration: none;
+padding: 2vh;
+display: block;
+
+}
+nav ul li a:hover {
+  background-color: #4CAF50;
+  border-radius: 5px;
+  padding: 2vh;
+}
+
+
+.footer-main {
+  margin-top: 1000px;
+}
